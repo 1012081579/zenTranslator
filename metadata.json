@@ -1,0 +1,5 @@
+{
+  "name": "ZenTranslate AI",
+  "description": "A minimalist black-themed AI translation tool providing multi-language translations and contextual examples using Gemini.",
+  "requestFramePermissions": []
+}
